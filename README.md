@@ -1,20 +1,20 @@
 ## Hi, I'm Isaiah
 
-I'm a student developer who likes building practical tools in Python and TypeScript. My main project is an accessibility tool that turns slides into handwritten notes. I'm also building a web app for documenting urban exploration locations.
+I'm a student developer who likes building practical tools in Python and TypeScript. My main project turns slides into notes in your own handwriting. I'm also building a web app for documenting urban exploration locations.
 
 ## Projects
 
 ### Handwriting Notes App
 [github.com/ilov3x1m/handwriting-notes-app](https://github.com/ilov3x1m/handwriting-notes-app)
 
-A Python application that converts PowerPoint presentations and PDFs into personalized handwritten notes, using handwriting samples collected from a reMarkable 2 tablet.
+An app that turns PowerPoint slides, PDFs and typed text into notes in your own handwriting, using samples you write on a reMarkable 2 tablet. My idea and design, built with Claude Code and set up for 8 classmates.
 
-**Technologies:** Python, Streamlit, PyMuPDF, Pillow, NumPy, ReportLab, python-pptx
+**Technologies:** Python, Swift, CSS, JavaScript, Streamlit, PyMuPDF, Pillow, NumPy, ReportLab, python-pptx
 
 - Generates a printable template, then extracts and cleans each handwritten character from the exported PDF.
 - Measures letter and word spacing and renders text with natural variation, handwritten punctuation and bullets.
-- Streamlit interface for uploading slides, editing the extracted text and downloading the result; runs locally only.
-- 365 automated tests using synthetic data, so no personal handwriting is needed to run them.
+- Runs only on your own computer, in a browser or as a Mac app, and shows the handwritten pages as you edit the text.
+- 598 automated tests; nearly all use synthetic data, so no personal handwriting is needed to run them.
 
 ### UrbanExplorer (private project, in development)
 
@@ -30,4 +30,4 @@ A location database for urban explorers in the United States. Each location page
 
 ## Languages and tools
 
-Python (Streamlit, PyMuPDF, Pillow, NumPy, ReportLab, python-pptx), TypeScript, Next.js and Supabase (UrbanExplorer, private), Git and GitHub.
+Python (Streamlit, PyMuPDF, Pillow, NumPy, ReportLab, python-pptx), Swift, TypeScript, Next.js and Supabase (UrbanExplorer, private), Git and GitHub.
