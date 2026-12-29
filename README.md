@@ -5,16 +5,16 @@ I'm a student developer who likes building practical tools in Python and TypeScr
 ## Projects
 
 ### Handwriting Notes App
-[github.com/ilov3x1m/handwriting-notes-app](https://github.com/ilov3x1m/handwriting-notes-app)
+[Download it or open it in your browser](https://github.com/ilov3x1m/handwriting-notes-app)
 
-An app that turns PowerPoint slides, PDFs and typed text into notes in your own handwriting, using samples you write on a reMarkable 2 tablet. My idea and design, built with Claude Code and set up for 8 classmates.
+An app that turns PowerPoint slides, PDFs and typed text into notes in your own handwriting, using samples you write once on any tablet with a pen, such as an iPad. My idea and design, built with Claude Code and set up for 8 classmates.
 
 **Technologies:** Python, Swift, CSS, JavaScript, Streamlit, PyMuPDF, Pillow, NumPy, ReportLab, python-pptx
 
 - Generates a printable template, then extracts and cleans each handwritten character from the exported PDF.
 - Measures letter and word spacing and renders text with natural variation, handwritten punctuation and bullets.
-- Runs only on your own computer, in a browser or as a Mac app, and shows the handwritten pages as you edit the text.
-- 598 automated tests; nearly all use synthetic data, so no personal handwriting is needed to run them.
+- Free apps for Windows, Mac and Linux, and a browser version for iPads, tablets and Chromebooks. Your notes and handwriting stay on your own device.
+- 615 automated tests; nearly all use synthetic data, so no personal handwriting is needed to run them.
 
 ### UrbanExplorer (private project, in development)
 
